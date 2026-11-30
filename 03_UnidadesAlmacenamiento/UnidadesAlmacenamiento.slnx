@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="UnidadesAlmacenamiento/UnidadesAlmacenamiento.vcxproj" Id="c4801f5d-bbd7-4e84-b17b-19bdfa511f68" />
+</Solution>
