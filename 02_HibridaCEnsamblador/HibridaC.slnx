@@ -1,7 +1,0 @@
-<Solution>
-  <Configurations>
-    <Platform Name="x64" />
-    <Platform Name="x86" />
-  </Configurations>
-  <Project Path="HibridaC/HibridaC.vcxproj" Id="0b79a101-c030-4f22-94ef-0ffe01574797" />
-</Solution>

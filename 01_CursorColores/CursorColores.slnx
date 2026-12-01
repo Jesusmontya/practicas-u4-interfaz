@@ -1,7 +1,0 @@
-<Solution>
-  <Configurations>
-    <Platform Name="x64" />
-    <Platform Name="x86" />
-  </Configurations>
-  <Project Path="CursorColores/CursorColores.vcxproj" Id="e65099d5-94b7-47f1-b5dd-9d40d3ab15eb" />
-</Solution>
